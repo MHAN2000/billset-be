@@ -1,0 +1,6 @@
+@Billset_HostAddress = http://localhost:5082
+
+GET {{Billset_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
